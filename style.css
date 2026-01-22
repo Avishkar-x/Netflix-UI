@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    /* font-family: sans-serif; */
+}
+
+.main {
+    background-image: url(Assets/img/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1300px, 100vw);
+    height: 80vh;
+    position: relative;
+
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    /* z-index: 1; */
+}
+
+nav {
+    width: 80vw;
+    height: 62px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 10;
+}
+
+body {
+    background-color: black;
+}
+
+nav img {
+    width: 152px;
+    position: relative;
+    z-index: 10;
+    top: 15px;
+
+}
+
+.hero {
+    font-family: "Martel Sans", sans-serif;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+
+    padding: 0px 30px;
+    /* top: 70px; */
+}
+
+.hero span:first-child,
+.hero span:nth-child(2) {
+    font-size: 48px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.hero span:nth-child(3) {
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.hero span:nth-child(4) {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.separation {
+    height: 7px;
+    background-color: grey;
+    position: relative;
+}
+
+.btn {
+    padding: 3px 7px;
+    /* border-radius: 3px; */
+    color: white;
+    background-color: rgba(23, 23, 23, 0.2);
+
+}
+
+.start {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.main input {
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.2);
+}
+
+.sign {
+    background-color: red;
+    color: white;
+
+}
+
+.text {
+    color: white;
+    font-size: 28px;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+.options {
+
+    width: 85vw;
+    margin: auto;
+    padding: 20px;
+}
+
+.opt_images {
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    gap: 24px;
+    padding-top: 15px;
+}
+
+.opt {
+    box-sizing: border-box;
+    width: 214px;
+    height: 300px;
+    border-radius: 18px;
+}
+
+.nxt_btn {
+    color: white;
+    background-color: rgb(45, 43, 43);
+    height: 80px;
+    width: 15px;
+    position: relative;
+    right: 137px;
+    top: 115px;
+}
+.reasons{
+    width: 85vw;
+    margin: auto;
+}
+.sec{
+    width: 318px;
+    height: 278.4px;
+    background-color:rgb(52, 58, 77);
+    border-radius: 12px ;
+    
+}
+.sec>div{
+    color: rgb(151, 149, 149);
+    text-align: center;
+    position: relative;
+    top: 80px;
+    padding: 18px;
+}
+.b{
+    padding-top: 19px;
+    display: flex;
+    gap: 44px;
+    font-family: sans-serif;
+}
+.sec>h1{
+    color: white;
+    text-align: center;
+    position: relative;
+    padding: 12px;
+    top: 30px;
+}
+.faq{
+    width: 85vw;
+    margin: auto;
+    padding: 20px 0px;
+}
+.q{
+    height: 84px;
+    background-color: rgb(52, 58, 77);
+}
+.common{
+    padding: 24px 0px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.footer{
+    width: 85vw;
+    margin: auto;
+    color: rgb(151, 149, 149);
+    font-size: 17px;
+    font-family: sans-serif;
+    min-height: 400px;
+}
+a:link{
+    color:rgb(151, 149, 149) ;
+}
+a:visited{
+    color:rgb(151, 149, 149) ;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+    padding-top: 30px;
+}
+    
+        
